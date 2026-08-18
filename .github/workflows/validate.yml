@@ -6,7 +6,7 @@ name: validate
 # branch's workflow with a WRITE token and repository secrets, in the context of a fork's pull
 # request. Every module here arrives as a pull request from a stranger. With `pull_request_target`,
 # opening one against this repo would hand that stranger a write token to the registry every
-# auto-lztinstall trusts — one keyword away from supply-chain compromise (R-7).
+# auto-lzt install trusts — one keyword away from supply-chain compromise (R-7).
 #
 # `pull_request` runs the fork's code with a read-only token and no secrets. The permissions block
 # below says so a second time, because defaults change and this must not.
